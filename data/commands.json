@@ -1,0 +1,1587 @@
+[
+  {
+    "id": 103,
+    "name": "test",
+    "description": "test",
+    "category": "other",
+    "tags": [],
+    "examples": [],
+    "favorite": false
+  },
+  {
+    "id": 1,
+    "name": "ls",
+    "description": "List files and directories",
+    "category": "file",
+    "tags": [
+      "list",
+      "directory"
+    ],
+    "examples": [
+      "ls -la",
+      "ls -lh /etc"
+    ],
+    "favorite": false
+  },
+  {
+    "id": 2,
+    "name": "cd",
+    "description": "Change the current directory",
+    "category": "file",
+    "tags": [
+      "directory",
+      "navigate"
+    ],
+    "examples": [
+      "cd /home",
+      "cd ..",
+      "cd ~"
+    ],
+    "favorite": false
+  },
+  {
+    "id": 3,
+    "name": "grep",
+    "description": "Search text using patterns in files",
+    "category": "search",
+    "tags": [
+      "search",
+      "text",
+      "pattern"
+    ],
+    "examples": [
+      "grep 'error' log.txt",
+      "grep -r 'hello' ./src"
+    ],
+    "favorite": true
+  },
+  {
+    "id": 4,
+    "name": "chmod",
+    "description": "Change file permissions",
+    "category": "permission",
+    "tags": [
+      "permission",
+      "security"
+    ],
+    "examples": [
+      "chmod 755 script.sh",
+      "chmod +x run.sh"
+    ],
+    "favorite": false
+  },
+  {
+    "id": 5,
+    "name": "ssh",
+    "description": "Connect to a remote server securely",
+    "category": "network",
+    "tags": [
+      "network",
+      "remote",
+      "secure"
+    ],
+    "examples": [
+      "ssh user@192.168.1.1",
+      "ssh -p 2222 user@server.com"
+    ],
+    "favorite": false
+  },
+  {
+    "name": "tar",
+    "description": "Archive and compress files",
+    "category": "file",
+    "tags": [
+      "archive",
+      "compress"
+    ],
+    "examples": [
+      "tar -czf out.tar.gz dir/",
+      "tar -xzf file.tar.gz"
+    ],
+    "id": 6,
+    "favorite": false
+  },
+  {
+    "name": "find",
+    "description": "Search for files in a directory hierarchy",
+    "category": "search",
+    "tags": [
+      "search",
+      "file"
+    ],
+    "examples": [
+      "find . -name '*.txt'",
+      "find /etc -type f -mtime -7"
+    ],
+    "id": 7,
+    "favorite": false
+  },
+  {
+    "name": "awk",
+    "description": "Pattern scanning and text processing language",
+    "category": "text",
+    "tags": [
+      "text",
+      "pattern",
+      "parse"
+    ],
+    "examples": [
+      "awk '{print $1}' file.txt",
+      "awk -F: '{print $1}' /etc/passwd"
+    ],
+    "id": 8,
+    "favorite": false
+  },
+  {
+    "name": "sed",
+    "description": "Stream editor for filtering and transforming text",
+    "category": "text",
+    "tags": [
+      "text",
+      "replace",
+      "edit"
+    ],
+    "examples": [
+      "sed 's/foo/bar/g' file.txt",
+      "sed -i 's/old/new/g' file.txt"
+    ],
+    "id": 9,
+    "favorite": false
+  },
+  {
+    "name": "cat",
+    "description": "Concatenate and display file contents",
+    "category": "file",
+    "tags": [
+      "file",
+      "read",
+      "display"
+    ],
+    "examples": [
+      "cat file.txt",
+      "cat file1.txt file2.txt > merged.txt"
+    ],
+    "id": 10,
+    "favorite": false
+  },
+  {
+    "name": "less",
+    "description": "View file contents page by page",
+    "category": "file",
+    "tags": [
+      "file",
+      "read",
+      "pager"
+    ],
+    "examples": [
+      "less file.txt",
+      "less +F logfile.log"
+    ],
+    "id": 11,
+    "favorite": false
+  },
+  {
+    "name": "head",
+    "description": "Display the first lines of a file",
+    "category": "file",
+    "tags": [
+      "file",
+      "read"
+    ],
+    "examples": [
+      "head file.txt",
+      "head -n 20 file.txt"
+    ],
+    "id": 12,
+    "favorite": false
+  },
+  {
+    "name": "tail",
+    "description": "Display the last lines of a file",
+    "category": "file",
+    "tags": [
+      "file",
+      "read",
+      "log"
+    ],
+    "examples": [
+      "tail file.txt",
+      "tail -f /var/log/syslog"
+    ],
+    "id": 13,
+    "favorite": false
+  },
+  {
+    "name": "wc",
+    "description": "Count lines, words, and characters in a file",
+    "category": "text",
+    "tags": [
+      "count",
+      "text"
+    ],
+    "examples": [
+      "wc -l file.txt",
+      "wc -w file.txt"
+    ],
+    "id": 14,
+    "favorite": false
+  },
+  {
+    "name": "sort",
+    "description": "Sort lines of text files",
+    "category": "text",
+    "tags": [
+      "sort",
+      "text"
+    ],
+    "examples": [
+      "sort file.txt",
+      "sort -r -n numbers.txt"
+    ],
+    "id": 15,
+    "favorite": false
+  },
+  {
+    "name": "uniq",
+    "description": "Remove duplicate lines from sorted input",
+    "category": "text",
+    "tags": [
+      "duplicate",
+      "text"
+    ],
+    "examples": [
+      "uniq file.txt",
+      "sort file.txt | uniq -c"
+    ],
+    "id": 16,
+    "favorite": false
+  },
+  {
+    "name": "cut",
+    "description": "Remove sections from each line of a file",
+    "category": "text",
+    "tags": [
+      "text",
+      "parse"
+    ],
+    "examples": [
+      "cut -d: -f1 /etc/passwd",
+      "cut -c1-10 file.txt"
+    ],
+    "id": 17,
+    "favorite": false
+  },
+  {
+    "name": "tr",
+    "description": "Translate or delete characters",
+    "category": "text",
+    "tags": [
+      "text",
+      "replace"
+    ],
+    "examples": [
+      "tr 'a-z' 'A-Z' < file.txt",
+      "tr -d '\\n' < file.txt"
+    ],
+    "id": 18,
+    "favorite": false
+  },
+  {
+    "name": "diff",
+    "description": "Compare files line by line",
+    "category": "file",
+    "tags": [
+      "compare",
+      "diff"
+    ],
+    "examples": [
+      "diff file1.txt file2.txt",
+      "diff -u old.txt new.txt"
+    ],
+    "id": 19,
+    "favorite": false
+  },
+  {
+    "name": "ln",
+    "description": "Create hard or symbolic links",
+    "category": "file",
+    "tags": [
+      "link",
+      "symlink"
+    ],
+    "examples": [
+      "ln -s /path/to/file link_name",
+      "ln file hardlink"
+    ],
+    "id": 20,
+    "favorite": false
+  },
+  {
+    "name": "touch",
+    "description": "Create empty files or update timestamps",
+    "category": "file",
+    "tags": [
+      "file",
+      "create"
+    ],
+    "examples": [
+      "touch newfile.txt",
+      "touch -t 202401010000 file.txt"
+    ],
+    "id": 21,
+    "favorite": false
+  },
+  {
+    "name": "mkdir",
+    "description": "Create directories",
+    "category": "file",
+    "tags": [
+      "directory",
+      "create"
+    ],
+    "examples": [
+      "mkdir newdir",
+      "mkdir -p parent/child/grandchild"
+    ],
+    "id": 22,
+    "favorite": false
+  },
+  {
+    "name": "rmdir",
+    "description": "Remove empty directories",
+    "category": "file",
+    "tags": [
+      "directory",
+      "delete"
+    ],
+    "examples": [
+      "rmdir emptydir",
+      "rmdir -p parent/child"
+    ],
+    "id": 23,
+    "favorite": false
+  },
+  {
+    "name": "pwd",
+    "description": "Print the current working directory",
+    "category": "file",
+    "tags": [
+      "directory",
+      "navigate"
+    ],
+    "examples": [
+      "pwd"
+    ],
+    "id": 24,
+    "favorite": false
+  },
+  {
+    "name": "df",
+    "description": "Report disk space usage of file systems",
+    "category": "system",
+    "tags": [
+      "disk",
+      "storage",
+      "monitor"
+    ],
+    "examples": [
+      "df -h",
+      "df -h /home"
+    ],
+    "id": 25,
+    "favorite": false
+  },
+  {
+    "name": "du",
+    "description": "Estimate file and directory disk usage",
+    "category": "system",
+    "tags": [
+      "disk",
+      "storage"
+    ],
+    "examples": [
+      "du -sh *",
+      "du -h --max-depth=1 /var"
+    ],
+    "id": 26,
+    "favorite": false
+  },
+  {
+    "name": "top",
+    "description": "Display real-time system process information",
+    "category": "process",
+    "tags": [
+      "process",
+      "monitor",
+      "cpu"
+    ],
+    "examples": [
+      "top",
+      "top -u username"
+    ],
+    "id": 27,
+    "favorite": false
+  },
+  {
+    "name": "htop",
+    "description": "Interactive process viewer with color display",
+    "category": "process",
+    "tags": [
+      "process",
+      "monitor",
+      "cpu"
+    ],
+    "examples": [
+      "htop",
+      "htop -u username"
+    ],
+    "id": 28,
+    "favorite": false
+  },
+  {
+    "name": "kill",
+    "description": "Send a signal to terminate a process",
+    "category": "process",
+    "tags": [
+      "process",
+      "kill"
+    ],
+    "examples": [
+      "kill 1234",
+      "kill -9 1234"
+    ],
+    "id": 29,
+    "favorite": false
+  },
+  {
+    "name": "killall",
+    "description": "Kill processes by name",
+    "category": "process",
+    "tags": [
+      "process",
+      "kill"
+    ],
+    "examples": [
+      "killall firefox",
+      "killall -9 python3"
+    ],
+    "id": 30,
+    "favorite": false
+  },
+  {
+    "name": "bg",
+    "description": "Resume a suspended job in the background",
+    "category": "process",
+    "tags": [
+      "process",
+      "background",
+      "job"
+    ],
+    "examples": [
+      "bg",
+      "bg %1"
+    ],
+    "id": 31,
+    "favorite": false
+  },
+  {
+    "name": "fg",
+    "description": "Bring a background job to the foreground",
+    "category": "process",
+    "tags": [
+      "process",
+      "foreground",
+      "job"
+    ],
+    "examples": [
+      "fg",
+      "fg %1"
+    ],
+    "id": 32,
+    "favorite": false
+  },
+  {
+    "name": "jobs",
+    "description": "List active background jobs",
+    "category": "process",
+    "tags": [
+      "process",
+      "job"
+    ],
+    "examples": [
+      "jobs",
+      "jobs -l"
+    ],
+    "id": 33,
+    "favorite": false
+  },
+  {
+    "name": "nohup",
+    "description": "Run a command immune to hangups",
+    "category": "process",
+    "tags": [
+      "process",
+      "background"
+    ],
+    "examples": [
+      "nohup python3 script.py &",
+      "nohup ./run.sh > out.log &"
+    ],
+    "id": 34,
+    "favorite": false
+  },
+  {
+    "name": "nice",
+    "description": "Run a command with modified scheduling priority",
+    "category": "process",
+    "tags": [
+      "process",
+      "priority"
+    ],
+    "examples": [
+      "nice -n 10 python3 script.py",
+      "nice -n -5 ./compile.sh"
+    ],
+    "id": 35,
+    "favorite": false
+  },
+  {
+    "name": "ping",
+    "description": "Test network connectivity to a host",
+    "category": "network",
+    "tags": [
+      "network",
+      "test"
+    ],
+    "examples": [
+      "ping google.com",
+      "ping -c 4 192.168.1.1"
+    ],
+    "id": 36,
+    "favorite": false
+  },
+  {
+    "name": "ifconfig",
+    "description": "Configure or display network interfaces",
+    "category": "network",
+    "tags": [
+      "network",
+      "interface"
+    ],
+    "examples": [
+      "ifconfig",
+      "ifconfig eth0"
+    ],
+    "id": 37,
+    "favorite": false
+  },
+  {
+    "name": "ip",
+    "description": "Show and manipulate network interfaces and routes",
+    "category": "network",
+    "tags": [
+      "network",
+      "interface",
+      "route"
+    ],
+    "examples": [
+      "ip addr show",
+      "ip route show"
+    ],
+    "id": 38,
+    "favorite": false
+  },
+  {
+    "name": "netstat",
+    "description": "Display network connections and statistics",
+    "category": "network",
+    "tags": [
+      "network",
+      "monitor",
+      "port"
+    ],
+    "examples": [
+      "netstat -tuln",
+      "netstat -an | grep LISTEN"
+    ],
+    "id": 39,
+    "favorite": false
+  },
+  {
+    "name": "ss",
+    "description": "Display socket statistics",
+    "category": "network",
+    "tags": [
+      "network",
+      "socket",
+      "port"
+    ],
+    "examples": [
+      "ss -tuln",
+      "ss -an | grep ESTABLISHED"
+    ],
+    "id": 40,
+    "favorite": false
+  },
+  {
+    "name": "wget",
+    "description": "Download files from the web non-interactively",
+    "category": "network",
+    "tags": [
+      "network",
+      "download"
+    ],
+    "examples": [
+      "wget https://example.com/file.zip",
+      "wget -r https://example.com"
+    ],
+    "id": 41,
+    "favorite": false
+  },
+  {
+    "name": "scp",
+    "description": "Securely copy files between hosts",
+    "category": "network",
+    "tags": [
+      "network",
+      "copy",
+      "secure"
+    ],
+    "examples": [
+      "scp file.txt user@host:/path/",
+      "scp user@host:/path/file.txt ."
+    ],
+    "id": 42,
+    "favorite": false
+  },
+  {
+    "name": "rsync",
+    "description": "Sync files and directories efficiently",
+    "category": "network",
+    "tags": [
+      "network",
+      "sync",
+      "backup"
+    ],
+    "examples": [
+      "rsync -av src/ dest/",
+      "rsync -avz src/ user@host:/dest/"
+    ],
+    "id": 43,
+    "favorite": false
+  },
+  {
+    "name": "nmap",
+    "description": "Network exploration and port scanning tool",
+    "category": "network",
+    "tags": [
+      "network",
+      "scan",
+      "security"
+    ],
+    "examples": [
+      "nmap 192.168.1.1",
+      "nmap -p 80,443 192.168.1.0/24"
+    ],
+    "id": 44,
+    "favorite": false
+  },
+  {
+    "name": "traceroute",
+    "description": "Trace the route packets take to a host",
+    "category": "network",
+    "tags": [
+      "network",
+      "route",
+      "debug"
+    ],
+    "examples": [
+      "traceroute google.com",
+      "traceroute -n 8.8.8.8"
+    ],
+    "id": 45,
+    "favorite": false
+  },
+  {
+    "name": "dig",
+    "description": "DNS lookup utility",
+    "category": "network",
+    "tags": [
+      "network",
+      "dns"
+    ],
+    "examples": [
+      "dig google.com",
+      "dig @8.8.8.8 example.com"
+    ],
+    "id": 46,
+    "favorite": false
+  },
+  {
+    "name": "host",
+    "description": "Perform DNS lookups",
+    "category": "network",
+    "tags": [
+      "network",
+      "dns"
+    ],
+    "examples": [
+      "host google.com",
+      "host 8.8.8.8"
+    ],
+    "id": 47,
+    "favorite": false
+  },
+  {
+    "name": "useradd",
+    "description": "Create a new user account",
+    "category": "user",
+    "tags": [
+      "user",
+      "admin"
+    ],
+    "examples": [
+      "useradd john",
+      "useradd -m -s /bin/bash john"
+    ],
+    "id": 48,
+    "favorite": false
+  },
+  {
+    "name": "usermod",
+    "description": "Modify a user account",
+    "category": "user",
+    "tags": [
+      "user",
+      "admin"
+    ],
+    "examples": [
+      "usermod -aG sudo john",
+      "usermod -s /bin/zsh john"
+    ],
+    "id": 49,
+    "favorite": false
+  },
+  {
+    "name": "userdel",
+    "description": "Delete a user account",
+    "category": "user",
+    "tags": [
+      "user",
+      "admin"
+    ],
+    "examples": [
+      "userdel john",
+      "userdel -r john"
+    ],
+    "id": 50,
+    "favorite": false
+  },
+  {
+    "name": "passwd",
+    "description": "Change user password",
+    "category": "user",
+    "tags": [
+      "user",
+      "password",
+      "security"
+    ],
+    "examples": [
+      "passwd",
+      "passwd john"
+    ],
+    "id": 51,
+    "favorite": false
+  },
+  {
+    "name": "su",
+    "description": "Switch to another user account",
+    "category": "user",
+    "tags": [
+      "user",
+      "switch"
+    ],
+    "examples": [
+      "su john",
+      "su - root"
+    ],
+    "id": 52,
+    "favorite": false
+  },
+  {
+    "name": "sudo",
+    "description": "Execute a command as superuser",
+    "category": "user",
+    "tags": [
+      "user",
+      "admin",
+      "permission"
+    ],
+    "examples": [
+      "sudo apt update",
+      "sudo -i"
+    ],
+    "id": 53,
+    "favorite": false
+  },
+  {
+    "name": "who",
+    "description": "Show who is logged in",
+    "category": "user",
+    "tags": [
+      "user",
+      "monitor"
+    ],
+    "examples": [
+      "who",
+      "who -a"
+    ],
+    "id": 54,
+    "favorite": false
+  },
+  {
+    "name": "w",
+    "description": "Show who is logged in and what they are doing",
+    "category": "user",
+    "tags": [
+      "user",
+      "monitor"
+    ],
+    "examples": [
+      "w",
+      "w username"
+    ],
+    "id": 55,
+    "favorite": false
+  },
+  {
+    "name": "chown",
+    "description": "Change file owner and group",
+    "category": "permission",
+    "tags": [
+      "permission",
+      "owner"
+    ],
+    "examples": [
+      "chown user file.txt",
+      "chown -R user:group dir/"
+    ],
+    "id": 56,
+    "favorite": false
+  },
+  {
+    "name": "chgrp",
+    "description": "Change group ownership of a file",
+    "category": "permission",
+    "tags": [
+      "permission",
+      "group"
+    ],
+    "examples": [
+      "chgrp group file.txt",
+      "chgrp -R group dir/"
+    ],
+    "id": 57,
+    "favorite": false
+  },
+  {
+    "name": "umask",
+    "description": "Set default file creation permissions",
+    "category": "permission",
+    "tags": [
+      "permission",
+      "default"
+    ],
+    "examples": [
+      "umask",
+      "umask 022"
+    ],
+    "id": 58,
+    "favorite": false
+  },
+  {
+    "name": "history",
+    "description": "Display command history",
+    "category": "shell",
+    "tags": [
+      "shell",
+      "history"
+    ],
+    "examples": [
+      "history",
+      "history | grep ssh"
+    ],
+    "id": 59,
+    "favorite": false
+  },
+  {
+    "name": "alias",
+    "description": "Create a shortcut for a command",
+    "category": "shell",
+    "tags": [
+      "shell",
+      "shortcut"
+    ],
+    "examples": [
+      "alias ll='ls -la'",
+      "alias gs='git status'"
+    ],
+    "id": 60,
+    "favorite": false
+  },
+  {
+    "name": "export",
+    "description": "Set environment variables",
+    "category": "shell",
+    "tags": [
+      "shell",
+      "environment"
+    ],
+    "examples": [
+      "export PATH=$PATH:/usr/local/bin",
+      "export EDITOR=vim"
+    ],
+    "id": 61,
+    "favorite": false
+  },
+  {
+    "name": "source",
+    "description": "Execute commands from a file in current shell",
+    "category": "shell",
+    "tags": [
+      "shell",
+      "script"
+    ],
+    "examples": [
+      "source ~/.bashrc",
+      "source .env"
+    ],
+    "id": 62,
+    "favorite": false
+  },
+  {
+    "name": "echo",
+    "description": "Display a line of text",
+    "category": "shell",
+    "tags": [
+      "shell",
+      "text",
+      "output"
+    ],
+    "examples": [
+      "echo 'Hello World'",
+      "echo $HOME"
+    ],
+    "id": 63,
+    "favorite": false
+  },
+  {
+    "name": "read",
+    "description": "Read input from the user or a file",
+    "category": "shell",
+    "tags": [
+      "shell",
+      "input"
+    ],
+    "examples": [
+      "read name",
+      "read -p 'Enter name: ' name"
+    ],
+    "id": 64,
+    "favorite": false
+  },
+  {
+    "name": "xargs",
+    "description": "Build and execute commands from standard input",
+    "category": "shell",
+    "tags": [
+      "shell",
+      "pipe"
+    ],
+    "examples": [
+      "find . -name '*.txt' | xargs rm",
+      "cat list.txt | xargs -I{} cp {} /dest/"
+    ],
+    "id": 65,
+    "favorite": false
+  },
+  {
+    "name": "tee",
+    "description": "Read from stdin and write to stdout and files",
+    "category": "shell",
+    "tags": [
+      "shell",
+      "pipe",
+      "output"
+    ],
+    "examples": [
+      "ls | tee output.txt",
+      "command | tee -a log.txt"
+    ],
+    "id": 66,
+    "favorite": false
+  },
+  {
+    "name": "pipe",
+    "description": "Connect output of one command to input of another using |",
+    "category": "shell",
+    "tags": [
+      "shell",
+      "pipe"
+    ],
+    "examples": [
+      "ls -la | grep '.txt'",
+      "ps aux | grep python | awk '{print $2}'"
+    ],
+    "id": 67,
+    "favorite": false
+  },
+  {
+    "name": "cron",
+    "description": "Schedule tasks to run automatically",
+    "category": "system",
+    "tags": [
+      "schedule",
+      "automation"
+    ],
+    "examples": [
+      "crontab -e",
+      "crontab -l"
+    ],
+    "id": 68,
+    "favorite": false
+  },
+  {
+    "name": "at",
+    "description": "Schedule a one-time task",
+    "category": "system",
+    "tags": [
+      "schedule",
+      "automation"
+    ],
+    "examples": [
+      "at 10:00 AM",
+      "echo 'script.sh' | at now + 1 hour"
+    ],
+    "id": 69,
+    "favorite": false
+  },
+  {
+    "name": "systemctl",
+    "description": "Control the systemd system and service manager",
+    "category": "system",
+    "tags": [
+      "service",
+      "system",
+      "daemon"
+    ],
+    "examples": [
+      "systemctl status nginx",
+      "systemctl restart ssh"
+    ],
+    "id": 70,
+    "favorite": false
+  },
+  {
+    "name": "journalctl",
+    "description": "Query and display systemd journal logs",
+    "category": "system",
+    "tags": [
+      "log",
+      "system",
+      "debug"
+    ],
+    "examples": [
+      "journalctl -xe",
+      "journalctl -u nginx -f"
+    ],
+    "id": 71,
+    "favorite": false
+  },
+  {
+    "name": "dmesg",
+    "description": "Display kernel ring buffer messages",
+    "category": "system",
+    "tags": [
+      "kernel",
+      "log",
+      "debug"
+    ],
+    "examples": [
+      "dmesg",
+      "dmesg | grep error"
+    ],
+    "id": 72,
+    "favorite": false
+  },
+  {
+    "name": "uname",
+    "description": "Print system information",
+    "category": "system",
+    "tags": [
+      "system",
+      "info"
+    ],
+    "examples": [
+      "uname -a",
+      "uname -r"
+    ],
+    "id": 73,
+    "favorite": false
+  },
+  {
+    "name": "uptime",
+    "description": "Show how long the system has been running",
+    "category": "system",
+    "tags": [
+      "system",
+      "monitor"
+    ],
+    "examples": [
+      "uptime",
+      "uptime -p"
+    ],
+    "id": 74,
+    "favorite": false
+  },
+  {
+    "name": "free",
+    "description": "Display memory usage",
+    "category": "system",
+    "tags": [
+      "memory",
+      "monitor"
+    ],
+    "examples": [
+      "free -h",
+      "free -m"
+    ],
+    "id": 75,
+    "favorite": false
+  },
+  {
+    "name": "lscpu",
+    "description": "Display CPU architecture information",
+    "category": "system",
+    "tags": [
+      "cpu",
+      "info"
+    ],
+    "examples": [
+      "lscpu",
+      "lscpu | grep 'CPU(s)'"
+    ],
+    "id": 76,
+    "favorite": false
+  },
+  {
+    "name": "lsblk",
+    "description": "List block devices",
+    "category": "system",
+    "tags": [
+      "disk",
+      "device"
+    ],
+    "examples": [
+      "lsblk",
+      "lsblk -f"
+    ],
+    "id": 77,
+    "favorite": false
+  },
+  {
+    "name": "mount",
+    "description": "Mount a filesystem",
+    "category": "system",
+    "tags": [
+      "disk",
+      "filesystem"
+    ],
+    "examples": [
+      "mount /dev/sdb1 /mnt",
+      "mount -t ntfs /dev/sdb1 /mnt"
+    ],
+    "id": 78,
+    "favorite": false
+  },
+  {
+    "name": "umount",
+    "description": "Unmount a filesystem",
+    "category": "system",
+    "tags": [
+      "disk",
+      "filesystem"
+    ],
+    "examples": [
+      "umount /mnt",
+      "umount -l /mnt"
+    ],
+    "id": 79,
+    "favorite": false
+  },
+  {
+    "name": "fdisk",
+    "description": "Partition table manipulator",
+    "category": "system",
+    "tags": [
+      "disk",
+      "partition"
+    ],
+    "examples": [
+      "fdisk -l",
+      "fdisk /dev/sdb"
+    ],
+    "id": 80,
+    "favorite": false
+  },
+  {
+    "name": "apt",
+    "description": "Package manager for Debian-based systems",
+    "category": "package",
+    "tags": [
+      "package",
+      "install",
+      "update"
+    ],
+    "examples": [
+      "apt install vim",
+      "apt update && apt upgrade"
+    ],
+    "id": 81,
+    "favorite": false
+  },
+  {
+    "name": "apt-get",
+    "description": "Command-line tool for handling packages",
+    "category": "package",
+    "tags": [
+      "package",
+      "install"
+    ],
+    "examples": [
+      "apt-get install curl",
+      "apt-get remove vim"
+    ],
+    "id": 82,
+    "favorite": false
+  },
+  {
+    "name": "dpkg",
+    "description": "Debian package manager",
+    "category": "package",
+    "tags": [
+      "package",
+      "install"
+    ],
+    "examples": [
+      "dpkg -i package.deb",
+      "dpkg -l | grep vim"
+    ],
+    "id": 83,
+    "favorite": false
+  },
+  {
+    "name": "snap",
+    "description": "Install and manage snap packages",
+    "category": "package",
+    "tags": [
+      "package",
+      "install"
+    ],
+    "examples": [
+      "snap install code",
+      "snap list"
+    ],
+    "id": 84,
+    "favorite": false
+  },
+  {
+    "name": "git",
+    "description": "Distributed version control system",
+    "category": "git",
+    "tags": [
+      "git",
+      "version-control"
+    ],
+    "examples": [
+      "git clone https://github.com/user/repo.git",
+      "git commit -am 'message'"
+    ],
+    "id": 85,
+    "favorite": false
+  },
+  {
+    "name": "git-init",
+    "description": "Initialize a new Git repository",
+    "category": "git",
+    "tags": [
+      "git",
+      "init"
+    ],
+    "examples": [
+      "git init",
+      "git init myproject"
+    ],
+    "id": 86,
+    "favorite": false
+  },
+  {
+    "name": "git-status",
+    "description": "Show the working tree status",
+    "category": "git",
+    "tags": [
+      "git",
+      "status"
+    ],
+    "examples": [
+      "git status",
+      "git status -s"
+    ],
+    "id": 87,
+    "favorite": false
+  },
+  {
+    "name": "git-log",
+    "description": "Show commit history",
+    "category": "git",
+    "tags": [
+      "git",
+      "history",
+      "log"
+    ],
+    "examples": [
+      "git log",
+      "git log --oneline --graph"
+    ],
+    "id": 88,
+    "favorite": false
+  },
+  {
+    "name": "git-branch",
+    "description": "List, create, or delete branches",
+    "category": "git",
+    "tags": [
+      "git",
+      "branch"
+    ],
+    "examples": [
+      "git branch",
+      "git branch -d feature-x"
+    ],
+    "id": 89,
+    "favorite": false
+  },
+  {
+    "name": "git-merge",
+    "description": "Join two or more branches together",
+    "category": "git",
+    "tags": [
+      "git",
+      "merge",
+      "branch"
+    ],
+    "examples": [
+      "git merge feature-x",
+      "git merge --no-ff feature-x"
+    ],
+    "id": 90,
+    "favorite": false
+  },
+  {
+    "name": "git-stash",
+    "description": "Temporarily save uncommitted changes",
+    "category": "git",
+    "tags": [
+      "git",
+      "stash"
+    ],
+    "examples": [
+      "git stash",
+      "git stash pop"
+    ],
+    "id": 91,
+    "favorite": false
+  },
+  {
+    "name": "docker",
+    "description": "Manage containers and images",
+    "category": "docker",
+    "tags": [
+      "docker",
+      "container"
+    ],
+    "examples": [
+      "docker ps",
+      "docker run -it ubuntu bash"
+    ],
+    "id": 92,
+    "favorite": false
+  },
+  {
+    "name": "docker-build",
+    "description": "Build a Docker image from a Dockerfile",
+    "category": "docker",
+    "tags": [
+      "docker",
+      "build",
+      "image"
+    ],
+    "examples": [
+      "docker build -t myapp .",
+      "docker build -f Dockerfile.prod -t myapp:prod ."
+    ],
+    "id": 93,
+    "favorite": false
+  },
+  {
+    "name": "docker-compose",
+    "description": "Define and run multi-container Docker apps",
+    "category": "docker",
+    "tags": [
+      "docker",
+      "compose",
+      "container"
+    ],
+    "examples": [
+      "docker-compose up -d",
+      "docker-compose down"
+    ],
+    "id": 94,
+    "favorite": false
+  },
+  {
+    "name": "vim",
+    "description": "Powerful terminal-based text editor",
+    "category": "editor",
+    "tags": [
+      "editor",
+      "text"
+    ],
+    "examples": [
+      "vim file.txt",
+      "vim +10 file.txt"
+    ],
+    "id": 95,
+    "favorite": false
+  },
+  {
+    "name": "nano",
+    "description": "Simple terminal text editor",
+    "category": "editor",
+    "tags": [
+      "editor",
+      "text"
+    ],
+    "examples": [
+      "nano file.txt",
+      "nano -l file.txt"
+    ],
+    "id": 96,
+    "favorite": false
+  },
+  {
+    "name": "cmp",
+    "description": "Compare two files byte by byte",
+    "category": "file",
+    "tags": [
+      "compare",
+      "file"
+    ],
+    "examples": [
+      "cmp file1 file2",
+      "cmp -l file1 file2"
+    ],
+    "id": 97,
+    "favorite": false
+  },
+  {
+    "name": "zip",
+    "description": "Package and compress files into a ZIP archive",
+    "category": "file",
+    "tags": [
+      "archive",
+      "compress"
+    ],
+    "examples": [
+      "zip archive.zip file1 file2",
+      "zip -r archive.zip dir/"
+    ],
+    "id": 98,
+    "favorite": false
+  },
+  {
+    "name": "unzip",
+    "description": "Extract files from a ZIP archive",
+    "category": "file",
+    "tags": [
+      "archive",
+      "extract"
+    ],
+    "examples": [
+      "unzip archive.zip",
+      "unzip archive.zip -d /dest/"
+    ],
+    "id": 99,
+    "favorite": false
+  },
+  {
+    "name": "tree",
+    "description": "Display directory structure as a tree",
+    "category": "file",
+    "tags": [
+      "directory",
+      "visual"
+    ],
+    "examples": [
+      "tree",
+      "tree -L 2 /etc"
+    ],
+    "id": 100,
+    "favorite": false
+  },
+  {
+    "name": "which",
+    "description": "Locate a command in the PATH",
+    "category": "shell",
+    "tags": [
+      "shell",
+      "locate"
+    ],
+    "examples": [
+      "which python3",
+      "which git"
+    ],
+    "id": 101,
+    "favorite": false
+  },
+  {
+    "name": "man",
+    "description": "Display the manual page for a command",
+    "category": "shell",
+    "tags": [
+      "help",
+      "manual"
+    ],
+    "examples": [
+      "man ls",
+      "man grep"
+    ],
+    "id": 102,
+    "favorite": false
+  },
+  {
+    "name": "EOF",
+    "description": "End of file marker, used to terminate heredoc input",
+    "category": "shell",
+    "tags": [
+      "heredoc",
+      "redirect",
+      "input"
+    ],
+    "examples": [
+      "cat << 'EOF' ... EOF",
+      "cat > file.txt << EOF ... EOF"
+    ],
+    "id": 104
+  }
+]
