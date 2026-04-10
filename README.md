@@ -3,6 +3,7 @@
 A personal Linux command dictionary with both a terminal (bash) and GUI interface.
 
 ## Project Structure
+```
 cmddict/
 ├── bin/
 │   └── cmddict.sh       # Main bash script
@@ -18,6 +19,7 @@ cmddict/
 │   └── icon.png         # App icon
 └── README.md
 
+```
 ## Installation
 
 ### 1. Install dependencies
